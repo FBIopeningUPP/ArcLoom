@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "ArcLoom") (type "KiCad") (uri "G:/MorePcb/fallen/ArcLoom/lib/ArcLoom.pretty") (options "") (descr ""))
+)
