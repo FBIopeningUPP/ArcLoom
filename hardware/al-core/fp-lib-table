@@ -1,4 +1,6 @@
 (fp_lib_table
  (version 7)
- (lib (name "ArcLoom") (type "KiCad") (uri "G:/MorePcb/fallen/ArcLoom/lib/ArcLoom.pretty") (options "") (descr ""))
+ (lib (name "ArcLoom") (type "KiCad") (uri "${KIPRJMOD}/../../lib/ArcLoom.pretty") (options "") (descr ""))
+	(lib (name "PCM_Capacitor_SMD_AKL") (type "KiCad") (uri "${KIPRJMOD}/../../lib/PCM_Capacitor_SMD_AKL.pretty") (options "") (descr "Alternate KiCad Library"))
+	(lib (name "PCM_Resistor_SMD_AKL") (type "KiCad") (uri "${KIPRJMOD}/../../lib/PCM_Resistor_SMD_AKL.pretty") (options "") (descr "Alternate KiCad Library"))
 )

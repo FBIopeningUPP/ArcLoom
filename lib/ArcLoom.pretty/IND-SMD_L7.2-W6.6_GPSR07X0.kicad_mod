@@ -23,7 +23,7 @@
 	(fp_line (start 3.25 -3.25) (end 3.25 3.25) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.25 3.25) (end -3.25 3.25) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -3.25 3.25) (end -3.25 -3.25) (layer F.CrtYd) (width 0.05))
-	(model "G:/MorePcb/fallen/ArcLoom/lib/ArcLoom.3dshapes/IND-SMD_L7.2-W6.6-H3.0_GPSR07X0.wrl"
+	(model "${KIPRJMOD}/../../lib/ArcLoom.3dshapes/IND-SMD_L7.2-W6.6-H3.0_GPSR07X0.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

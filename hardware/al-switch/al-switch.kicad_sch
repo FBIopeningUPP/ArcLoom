@@ -9727,7 +9727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x04_P4.5mm_D0.65mm_OD2mm_Relief"
+		(property "Footprint" "ArcLoom:WireSolderPads_1x04_P4.5mm"
 			(at 277.495 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -11123,7 +11123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x04_P4.5mm_D0.65mm_OD2mm_Relief"
+		(property "Footprint" "ArcLoom:WireSolderPads_1x04_P4.5mm"
 			(at 277.495 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -11524,7 +11524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x04_P4.5mm_D0.65mm_OD2mm_Relief"
+		(property "Footprint" "ArcLoom:WireSolderPads_1x04_P4.5mm"
 			(at 72.39 205.74 0)
 			(hide yes)
 			(show_name no)
