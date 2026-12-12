@@ -1,0 +1,85 @@
+Value,Footprint,Qty,Boards,References
+100nF,C_0603_1608Metric,77,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C1 al-pod:C2 al-pod:C3 al-pod:C4 al-pod:C5 al-pod:C6 al-pod:C7 al-pod:C15 al-pod:C16 al-pod:C17 al-pod:C18 al-pod:C19 al-pod:C20 al-pod:C23 al-pod:C26 al-switch:C1 al-switch:C2 al-switch:C3 al-switch:C4 al-switch:C5 al-switch:C6 al-switch:C7 al-switch:C23 al-switch:C26 al-switch:C31 al-switch:C32 al-switch:C33 al-switch:C34 al-core:C1 al-core:C2 al-core:C3 al-core:C4 al-core:C5 al-core:C6 al-core:C7 al-core:C23 al-core:C26 al-power:C1 al-power:C2 al-power:C3 al-power:C4 al-power:C5 al-power:C6 al-power:C7 al-power:C23 al-power:C26 al-power:C31 al-power:C32 al-power:C33 al-output:C1 al-output:C2 al-output:C3 al-output:C4 al-output:C5 al-output:C6 al-output:C7 al-output:C23 al-output:C26 al-accessory:C1 al-accessory:C2 al-accessory:C3 al-accessory:C4 al-accessory:C5 al-accessory:C6 al-accessory:C7 al-accessory:C23 al-accessory:C26 al-link:C1 al-link:C2 al-link:C3 al-link:C4 al-link:C5 al-link:C6 al-link:C7 al-link:C23 al-link:C26 al-link:C32
+2.2uF / 100V,C_1210_3225Metric,14,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C8 al-pod:C11 al-switch:C8 al-switch:C11 al-core:C8 al-core:C11 al-power:C8 al-power:C11 al-output:C8 al-output:C11 al-accessory:C8 al-accessory:C11 al-link:C8 al-link:C11
+100nF,C_0805_2012Metric,14,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C9 al-pod:C10 al-switch:C9 al-switch:C10 al-core:C9 al-core:C10 al-power:C9 al-power:C10 al-output:C9 al-output:C10 al-accessory:C9 al-accessory:C10 al-link:C9 al-link:C10
+220uF,C_0805_2012Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C12 al-switch:C12 al-core:C12 al-power:C12 al-output:C12 al-accessory:C12 al-link:C12
+4.7uF,C_0805_2012Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C13 al-switch:C13 al-core:C13 al-power:C13 al-output:C13 al-accessory:C13 al-link:C13
+22uF,C_0805_2012Metric,8,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C14 al-switch:C14 al-core:C14 al-power:C14 al-output:C14 al-accessory:C14 al-link:C14 al-link:C31
+18pF,C_0603_1608Metric,14,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C21 al-pod:C22 al-switch:C21 al-switch:C22 al-core:C21 al-core:C22 al-power:C21 al-power:C22 al-output:C21 al-output:C22 al-accessory:C21 al-accessory:C22 al-link:C21 al-link:C22
+1uF,C_0603_1608Metric,8,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C24 al-switch:C24 al-core:C24 al-power:C24 al-output:C24 al-accessory:C24 al-link:C24 al-link:C33
+4.7uF,C_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:C25 al-switch:C25 al-core:C25 al-power:C25 al-output:C25 al-accessory:C25 al-link:C25
+SS110,D_SMA,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:D1 al-switch:D1 al-core:D1 al-power:D1 al-output:D1 al-accessory:D1 al-link:D1
+BZT52C4V7,D_SOD-123,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:D2 al-switch:D2 al-core:D2 al-power:D2 al-output:D2 al-accessory:D2 al-link:D2
+PESD2CANFD24V-TR,SOT-23,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:D3 al-switch:D3 al-core:D3 al-power:D3 al-output:D3 al-accessory:D3 al-link:D3
+PESD5V0S1UL,D_SOD-882,6,al-pod,al-pod:D4 al-pod:D5 al-pod:D6 al-pod:D7 al-pod:D8 al-pod:D9
+CYA0850-33UH,IND-SMD_L9.2-W8.0,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:L1 al-switch:L1 al-core:L1 al-power:L1 al-output:L1 al-accessory:L1 al-link:L1
+CYA0630-2.2UH,IND-SMD_L7.2-W6.6_GPSR07X0,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:L2 al-switch:L2 al-core:L2 al-power:L2 al-output:L2 al-accessory:L2 al-link:L2
+0,R_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R1 al-switch:R1 al-core:R1 al-power:R1 al-output:R1 al-accessory:R1 al-link:R1
+10k,R_0603_1608Metric,30,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R2 al-pod:R4 al-pod:R15 al-pod:R16 al-pod:R17 al-pod:R18 al-pod:R19 al-pod:R20 al-pod:R21 al-switch:R2 al-switch:R4 al-switch:R21 al-core:R2 al-core:R4 al-core:R35 al-core:R37 al-power:R2 al-power:R4 al-power:R21 al-output:R2 al-output:R4 al-output:R21 al-accessory:R2 al-accessory:R4 al-accessory:R21 al-link:R2 al-link:R4 al-link:R21 al-link:R31 al-link:R32
+240k,R_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R3 al-switch:R3 al-core:R3 al-power:R3 al-output:R3 al-accessory:R3 al-link:R3
+450k,R_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R5 al-switch:R5 al-core:R5 al-power:R5 al-output:R5 al-accessory:R5 al-link:R5
+100k,R_0603_1608Metric,19,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R6 al-pod:R7 al-switch:R6 al-switch:R7 al-core:R6 al-core:R7 al-core:R36 al-power:R6 al-power:R7 al-output:R6 al-output:R7 al-output:R83 al-output:R84 al-output:R85 al-accessory:R6 al-accessory:R7 al-accessory:R83 al-link:R6 al-link:R7
+27k,R_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R8 al-switch:R8 al-core:R8 al-power:R8 al-output:R8 al-accessory:R8 al-link:R8
+1k,R_0603_1608Metric,25,al-accessory al-output al-pod al-power al-switch,al-pod:R9 al-pod:R10 al-pod:R11 al-pod:R12 al-pod:R13 al-pod:R14 al-switch:R13 al-switch:R14 al-power:R32 al-output:R40 al-output:R41 al-output:R42 al-output:R43 al-output:R50 al-output:R51 al-output:R52 al-output:R53 al-output:R60 al-output:R61 al-output:R62 al-output:R63 al-accessory:R40 al-accessory:R41 al-accessory:R42 al-accessory:R43
+120R,R_0603_1608Metric,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:R22 al-switch:R22 al-core:R22 al-power:R22 al-output:R22 al-accessory:R22 al-link:R22
+BTN1,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP1
+BTN2,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP2
+BTN3,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP3
+BTN4,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP4
+BTN5,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP5
+BTN6,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP6
+BTN_RETURN,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP7
+HARNESS_VIN,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP8
+HARNESS_GND,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP9
+HARNESS_CANH,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP10
+HARNESS_CANL,TestPoint_Pad_D2.0mm,1,al-pod,al-pod:TP11
+SWD_VREF,TestPoint_Pad_D2.0mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:TP12 al-switch:TP12 al-core:TP12 al-power:TP12 al-output:TP12 al-accessory:TP12 al-link:TP12
+SWDIO,TestPoint_Pad_D2.0mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:TP13 al-switch:TP13 al-core:TP13 al-power:TP13 al-output:TP13 al-accessory:TP13 al-link:TP13
+SWCLK,TestPoint_Pad_D2.0mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:TP14 al-switch:TP14 al-core:TP14 al-power:TP14 al-output:TP14 al-accessory:TP14 al-link:TP14
+SWD_NRST,TestPoint_Pad_D2.0mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:TP15 al-switch:TP15 al-core:TP15 al-power:TP15 al-output:TP15 al-accessory:TP15 al-link:TP15
+SWD_GND,TestPoint_Pad_D2.0mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:TP16 al-switch:TP16 al-core:TP16 al-power:TP16 al-output:TP16 al-accessory:TP16 al-link:TP16
+STM32G431CBT6,LQFP-48_7x7mm_P0.5mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:U1 al-switch:U1 al-core:U1 al-power:U1 al-output:U1 al-accessory:U1 al-link:U1
+TJA1044GT/3Z,SO-8_L4.9-W3.9-P1.27-LS5.9-BL,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:U2 al-switch:U2 al-core:U2 al-power:U2 al-output:U2 al-accessory:U2 al-link:U2
+MP9486AGN-Z,SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL-EP3.1,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:U3 al-switch:U3 al-core:U3 al-power:U3 al-output:U3 al-accessory:U3 al-link:U3
+TLV62568DBVR,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:U4 al-switch:U4 al-core:U4 al-power:U4 al-output:U4 al-accessory:U4 al-link:U4
+X32258MOB4SI,Crystal_SMD_3225-4Pin_3.2x2.5mm,7,al-accessory al-core al-link al-output al-pod al-power al-switch,al-pod:Y1 al-switch:Y1 al-core:Y1 al-power:Y1 al-output:Y1 al-accessory:Y1 al-link:Y1
+500mA 63V Slow,Fuse_1206_3216Metric,2,al-switch,al-switch:F1 al-switch:F2
+MAIN_HARNESS,WireSolderPads_1x04_P4.5mm,3,al-core al-link al-switch,al-switch:J1 al-core:J1 al-link:J1
+POD_L,WireSolderPads_1x04_P4.5mm,1,al-switch,al-switch:J2
+POD_R,WireSolderPads_1x04_P4.5mm,1,al-switch,al-switch:J3
+0.10R 1% 1W,R_2512_6332Metric,2,al-switch,al-switch:R11 al-switch:R12
+VIN,TestPoint_Pad_D2.0mm,1,al-switch,al-switch:TP17
+GND,TestPoint_Pad_D2.0mm,1,al-switch,al-switch:TP18
+CANH,TestPoint_Pad_D2.0mm,1,al-switch,al-switch:TP19
+CANL,TestPoint_Pad_D2.0mm,1,al-switch,al-switch:TP20
+INA293A1IDBVR,SOT-23-5,3,al-power al-switch,al-switch:U5 al-switch:U6 al-power:U5
+USBLC6-2SC6,SOT-23-6,1,al-core,al-core:D10
+USB-C  USB4105,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,al-core,al-core:J2
+BSS138,SOT-23,1,al-core,al-core:Q1
+5.1k 1%,R_0603_1608Metric,2,al-core,al-core:R31 al-core:R32
+0R,R_0603_1608Metric,2,al-core,al-core:R33 al-core:R34
+MINI 32V - SIZE TO LOAD,Fuseholder_Blade_Mini_Keystone_3568,3,al-power,al-power:F1 al-power:F2 al-power:F3
+PROTECTED BATTERY INPUT,WireSolderPads_1x02_P4.5mm,1,al-power,al-power:J1
+LOGIC_FEED,WireSolderPads_1x02_P4.5mm,1,al-power,al-power:J2
+OUTPUT_FEED,WireSolderPads_1x02_P4.5mm,1,al-power,al-power:J3
+ACCESSORY_FEED,WireSolderPads_1x02_P4.5mm,1,al-power,al-power:J4
+CAN,WireSolderPads_1x03_P4.5mm,1,al-power,al-power:J5
+5mR CSS2H-3920K-5L00F,R_Bourns_CSS2H-3920,1,al-power,al-power:R31
+180k 1%,R_0603_1608Metric,1,al-power,al-power:R33
+20k 1%,R_0603_1608Metric,1,al-power,al-power:R34
+100nF 50V,C_0805_2012Metric,4,al-accessory al-output,al-output:C40 al-output:C41 al-output:C42 al-accessory:C40
+10nF,C_0603_1608Metric,4,al-accessory al-output,al-output:C45 al-output:C46 al-output:C47 al-accessory:C45
+CAN_LOGIC,WireSolderPads_1x04_P4.5mm,2,al-accessory al-output,al-output:J1 al-accessory:J1
+LOAD_FEED,WireSolderPads_1x02_P4.5mm,2,al-accessory al-output,al-output:J2 al-accessory:J2
+INDICATORS,WireSolderPads_1x03_P4.5mm,1,al-output,al-output:J3
+HEADLIGHT,WireSolderPads_1x03_P4.5mm,1,al-output,al-output:J4
+HORN,WireSolderPads_1x02_P4.5mm,1,al-output,al-output:J5
+SPARE,WireSolderPads_1x02_P4.5mm,1,al-output,al-output:J6
+47k,R_0603_1608Metric,16,al-accessory al-output,al-output:R44 al-output:R45 al-output:R46 al-output:R47 al-output:R54 al-output:R55 al-output:R56 al-output:R57 al-output:R64 al-output:R65 al-output:R66 al-output:R67 al-accessory:R44 al-accessory:R45 al-accessory:R46 al-accessory:R47
+1.2k,R_0603_1608Metric,4,al-accessory al-output,al-output:R80 al-output:R81 al-output:R82 al-accessory:R80
+22k,R_0603_1608Metric,4,al-accessory al-output,al-output:R86 al-output:R87 al-output:R88 al-accessory:R86
+BTS70082EPAXUMA1,PG-TSDSO-14_L4.9-W3.9-P0.65-LS6.0-BL-EP,4,al-accessory al-output,al-output:U5 al-output:U6 al-output:U7 al-accessory:U5
+ACCESSORY_1,WireSolderPads_1x02_P4.5mm,1,al-accessory,al-accessory:J3
+ACCESSORY_2,WireSolderPads_1x02_P4.5mm,1,al-accessory,al-accessory:J4
+ESP PROGRAMMING,WireSolderPads_1x06_P4.5mm,1,al-link,al-link:J2
+ESP32-S3-MINI-1-N8,BULETM-SMD_ESP32-S3-MINI-1-N8,1,al-link,al-link:U5

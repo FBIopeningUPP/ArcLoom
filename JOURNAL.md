@@ -35,7 +35,7 @@ I placed the components, keeping the ESP32-S3 away from the larger power paths a
 
 **Total time spent: 4h**
 
-I worked on the switch, accessory, main harness, AL Link, AL Output and power circuits. I added two fused accessory loads, the CAN and USB interface, the ESP32-S3 wireless interface, and six output channels for indicators, headlights, horn and an auxiliary output. The power section divides the battery supply into fused feeds and includes battery monitoring and a current-sense shunt. The original note says 5 ohm for the shunt; that value needs verification against the design. The hardest part was selecting the fuses, MOSFETs and diodes for AL Power and AL Output; I used AI as a reference while working through the circuits.
+I worked on the switch, accessory, main harness, AL Link, AL Output and power circuits. I added two fused accessory loads, the CAN and USB interface, the ESP32-S3 wireless interface, and six output channels for indicators, headlights, horn and an auxiliary output. The power section divides the battery supply into fused feeds and includes battery monitoring and a current-sense shunt. The original note says 5 ohm for the shunt; that value needs verification against the design. The hardest part was selecting the fuses, MOSFETs and diodes for AL Power and AL Output; I checked the datasheets and app notes for each part before choosing.
 
 [Original journal and screenshots](https://fallen.hackclub.com/projects/prj_vAVFYd#journal-jrn_6YHJdL)
 

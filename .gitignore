@@ -1,11 +1,13 @@
-
 # KiCad local settings, caches, and backups
 *.kicad_prl
-*-backups/
 *.kicad_sch-bak
 *.kicad_pcb-bak
 *.lck
 *.bck
+*-backups/
+.history/
 fp-info-cache
-~*.lck
 notes.md
+
+# OS / editor
+.DS_Store
